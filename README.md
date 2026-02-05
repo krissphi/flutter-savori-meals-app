@@ -37,7 +37,7 @@ A Flutter recipe and meal management application.
 1. Clone the repository
 
 ```bash
-git clone https://github.com/krissphi/savori.git
+git clone https://github.com/krissphi/flutter-savori-meals-app.git
 cd savori
 ```
 
